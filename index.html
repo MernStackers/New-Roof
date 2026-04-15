@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roof Replacement USA</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+font-family:'Montserrat',sans-serif;
+background:#f4f6f9;
+color:#111;
+}
+
+/* HEADER */
+.header{
+background:#ffffff;
+padding:20px;
+text-align:center;
+font-size:28px;
+font-weight:800;
+}
+
+/* HERO */
+.hero{
+position:relative;
+height:70vh;
+background:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c') center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:#fff;
+}
+
+.hero::after{
+content:'';
+position:absolute;
+inset:0;
+background:rgba(0,0,0,0.45);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+max-width:700px;
+padding:20px;
+animation:fadeUp 1s ease;
+}
+
+.hero h1{
+font-size:42px;
+font-weight:800;
+margin-bottom:20px;
+}
+
+.hero a{
+display:inline-block;
+background:#e53935;
+padding:18px 40px;
+font-size:22px;
+color:#fff;
+font-weight:700;
+border-radius:8px;
+text-decoration:none;
+transition:0.3s;
+}
+
+.hero a:hover{
+transform:scale(1.05);
+background:#c62828;
+}
+
+/* STEPS */
+.steps{
+padding:50px 20px;
+text-align:center;
+}
+
+.steps h2{
+font-size:32px;
+margin-bottom:30px;
+}
+
+.step-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+}
+
+.step{
+background:#fff;
+border-radius:10px;
+padding:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.step:hover{
+transform:translateY(-5px);
+}
+
+.step img{
+width:100%;
+border-radius:8px;
+margin-bottom:10px;
+}
+
+.step p{
+font-size:14px;
+}
+
+/* CTA SECTION */
+.cta{
+position:relative;
+background:url('https://images.unsplash.com/photo-1507089947367-19c1da9775ae') center/cover no-repeat;
+padding:80px 20px;
+color:#fff;
+text-align:center;
+}
+
+.cta::after{
+content:'';
+position:absolute;
+inset:0;
+background:rgba(0,0,0,0.6);
+}
+
+.cta-content{
+position:relative;
+z-index:2;
+}
+
+.cta h2{
+font-size:34px;
+margin-bottom:20px;
+}
+
+.cta a{
+display:inline-block;
+background:#e53935;
+padding:16px 35px;
+font-size:20px;
+color:#fff;
+border-radius:8px;
+text-decoration:none;
+transition:0.3s;
+}
+
+.cta a:hover{
+background:#c62828;
+transform:scale(1.05);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+.step-grid{
+grid-template-columns:1fr 1fr;
+}
+.hero h1{
+font-size:32px;
+}
+}
+
+@media(max-width:500px){
+.step-grid{
+grid-template-columns:1fr;
+}
+.hero{
+height:60vh;
+}
+}
+
+/* ANIMATION */
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(30px);}
+to{opacity:1;transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+Is Your Roof Ready for Spring? Schedule Your Replacement
+</div>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Get a Brand-New Roof Installed in as Little as ONE Day!</h1>
+<a href="https://start.roofreplacementusa.com/?utm_medium=#affid%23-%23s1%23&utm_content=%23oreqid%23">
+Get Pricing Now (FREE!)
+</a>
+</div>
+</section>
+
+<section class="steps">
+<h2>Our Easy 4-Step Process</h2>
+
+<div class="step-grid">
+
+<div class="step">
+<img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea">
+<p><b>Step 1)</b> We tear-off your old roof if needed</p>
+</div>
+
+<div class="step">
+<img src="https://images.unsplash.com/photo-1590650153855-d9e808231d41">
+<p><b>Step 2)</b> Install energy-efficient underlayment</p>
+</div>
+
+<div class="step">
+<img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd">
+<p><b>Step 3)</b> Install your brand-new roof</p>
+</div>
+
+<div class="step">
+<img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952">
+<p><b>Step 4)</b> Clean everything up</p>
+</div>
+
+</div>
+</section>
+
+<section class="cta">
+<div class="cta-content">
+<h2>The End Result: A Beautiful New Roof in as Little as ONE Day!</h2>
+<a href="https://start.roofreplacementusa.com/?utm_medium=#affid%23-%23s1%23&utm_content=%23oreqid%23">
+Get Pricing
+</a>
+</div>
+</section>
+
+</body>
+</html>
